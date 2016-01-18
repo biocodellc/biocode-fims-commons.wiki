@@ -1,4 +1,3 @@
-Getting Started
   * [Getting Started] (https://github.com/biocodellc/biocode-fims-commons/wiki/Getting-Started)
 
 About Biocode-FIMS
