@@ -1,0 +1,66 @@
+#Installation instructions for BCID
+
+= Instructions for installing BCID =
+BCID is a centralized service for managing user accounts, projects, and connecting to the EZID system.  To that end, one BCID service can run one or many FIMS installations.  If you want to install your own BCID system, then you can use the following instructions.
+
+== Table of Contents for Installation ==
+
+  # Server Requirements
+  # BCID Installation
+  # Tomcat specific installation instructions
+  # Oauth setup to enable other applications to connect to BCID
+
+==1. Server Requirements ==
+BCID has been installed and run on CentOS and MacOS.  It should be compatible with any
+UNIX operating system.
+
+*Requirements:*
+  * mysql database
+  * Java > 7
+  * Java servlet container: Tomcat, Glassfish, or Jetty
+
+*Reccomendations:*
+  * It is strongly recommended to install BCID on port 80 of your server or, at least use port-forwarding (e.g. from iptables from 80 to whatever port your servlet container runs on).
+
+==2. BCID Installation ==
+  * Get an EZID account and password and reference your NAAN in the configuration properties file.   See http://nt2.net/ezid for more information
+
+  * Download source code from http://code.google.com/p/bcid
+
+  * Database installation
+     * Install mysql on your server of choice
+     * Run bcidCreateTables.sql for creating tables and indexes
+    NOTE: you MUST have ark:/99999/fk4 as the first dataset!, this can be installed using:
+    INSERT INTO datasets (datasets_id,ezidMade,ezidRequest,internalID, resourceType, prefix, users_id) VALUES (1,0,0,uuid(),"http://www.w3.org/2000/01/rdf-schema#Resource",'ark:/99999/fk4',1);
+
+  * Configure properties
+    A property file must be configured with settings relative to your environment.  Do this by
+    copying bcidsettings.template to bcidsettings.props and change appropriate values
+
+  * Build WAR file using the provided build.xml ANT build file and deploy to your servlet container.  
+    * IMPORTANT! Each deployment of BCID should have its own deployment target in the build.xml file.  Multiple deployment targets mean that the interface can be coded however each deployment target wishes which is a big plus.  The downside is is that any javascript/interface changes to the BCID system need to be applied to each system.  Use the special-built deployment target applicable for your installation.
+
+==3. Tomcat specific installation instructions ==
+See the following to get setup:
+http://tecadmin.net/steps-to-install-tomcat-server-on-centos-rhel/#
+
+More information/autostart on boot, etc:
+http://wiki.glitchdata.com/index.php?title=Tomcat_Installation
+
+Getting an application to become root:
+http://stackoverflow.com/questions/7276989/howto-set-the-context-path-of-a-web-application-in-tomcat-7-0
+
+BCID should normally be the root service.
+
+Create {TOMCAT_ROOT}/conf/Catalina/localhost/ROOT.xml) with:
+{{{
+<Context
+  docBase="/opt/mywebapps/bcid"
+  path="/"
+  reloadable="true"
+/>
+}}}
+
+==4. Oauth setup to enable other applications to connect to BCID ==
+
+See the [oauth Oauth wiki page] for more information about setting the ability to use user accounts on this system.
