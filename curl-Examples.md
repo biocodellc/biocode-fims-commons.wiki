@@ -1,8 +1,6 @@
-#curl Examples for use in calling BCID services
+This page explains how to call Biocode-Fims services using curl  --  For a list of Biocode-FIms service call options see the [http://biscicol.org/biocode-fims/rest/biocode-fims.wadl Service Descriptions].
 
-This page explains how to call BCID services using curl  --  For a list of BCID service call options see the [http://biscicol.org/bcid/rest/bcid.wadl Service Descriptions].
-
-= Public Content =
+##Public Content
 
 Attempt a simple call to resolve an ARK (return HTML)
 
@@ -15,7 +13,7 @@ Resolve an ARK, returning RDF/XML, for a group + suffix:
 curl -L  -H "Accept: application/rdf+xml" http://biscicol.org/id/ark:/21547/R2MBIO56
 ```
 
-= Secure Content =
+##Secure Content
 
 First thing is to authenticate and set cookies.  Make sure to do this in a directory where you have write access:
 
@@ -33,7 +31,7 @@ If this is a new account without any datasets associated with it, if this reques
 
 {"0":"Create new group"}]
 
-= Using the Creator =
+##Using the Creator
 
 The following is an example of how to create a new data group and register local IDs with BCID.    There are two main ways to create new data groups. The first way is to specify the resourceType in the request, such as:
 
