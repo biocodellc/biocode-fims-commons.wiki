@@ -1,6 +1,3 @@
-#Working with Projects and Expeditions
-
-NOTE: This page is lacking specific instructions on how to use the UI
 ##Introduction
 
 Recognizing the importance of linking identifiers to the source from which they came, the BCID system tracks projects and expeditions.  Multiple expeditions are contained with a single project.  
