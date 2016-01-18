@@ -1,4 +1,5 @@
-[Getting Started] (https://github.com/biocodellc/biocode-fims-commons/wiki/Getting-Started)
+Getting Started
+  *[Getting Started] (https://github.com/biocodellc/biocode-fims-commons/wiki/Getting-Started)
 
 About BCIDs
   * [BCIDs Introduction to BCIDs] (https://github.com/biocodellc/biocode-fims-commons/wiki/BCIDs)
