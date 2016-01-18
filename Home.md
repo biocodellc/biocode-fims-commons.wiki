@@ -1,14 +1,12 @@
-About BCID
-  * [BCIDs Introduction to BCIDs] (https://github.com/biscicol/bcid/wiki/BCIDs)
-  * [About the BCID Resolution System] (https://github.com/biscicol/bcid/wiki/BCIDResolutionSystem)
-  * [Setting up projects and datasets] (https://github.com/biscicol/bcid/wiki/projectsAndDatasets)
-  * [accounts About BCID user accounts] (https://github.com/biscicol/bcid/wiki/accounts)
+[Getting Started] (https://github.com/biocodellc/biocode-fims-commons/wiki/Getting-Started)
 
-Advanced Features
-  * [deepRoots About using "Deep Roots", a format for extending parent/child paths] (https://github.com/biscicol/bcid/wiki/deepRoots)
+About BCIDs
+  * [BCIDs Introduction to BCIDs] (https://github.com/biocodellc/biocode-fims-commons/wiki/BCIDs)
+  * [About the Biocode-Fims BCID Resolution System] (https://github.com/biocodellc/biocode-fims-commons/wiki/BCID-Resolution-System)
+  * [Setting up projects and expeditions] (https://github.com/biocodellc/biocode-fims-commons/wiki/Projects-and-Expeditions)
+  * [accounts About Biocode-Fims user accounts] (https://github.com/biocodellc/biocode-fims-commons/wiki/User-Accounts)
 
 For Developers
-  * [curlExamples some examples of using Curl to call BCID services and resolver] (https://github.com/biscicol/bcid/wiki/curlExamples)
-  * [accounts About BCID user accounts] (https://github.com/biscicol/bcid/wiki/accounts)
-  * [oauth About the Oauth System] (https://github.com/biscicol/bcid/wiki/oauth)
-  * [Installation instructions] (https://github.com/biscicol/bcid/wiki/Installation)
+  * [curlExamples some examples of using Curl to call BCID services and resolver] (https://github.com/biocodellc/biocode-fims-commons/wiki/curl-Examples)
+  * [oauth About the Oauth System] (https://github.com/biocodellc/biocode-fims-commons/wiki/OAuth2)
+  * [Installation instructions] (https://github.com/biocodellc/biocode-fims-commons/wiki/Intallation)
