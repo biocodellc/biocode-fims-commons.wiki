@@ -1,3 +1,5 @@
+Documentation on FIMS is maintained at the [FIMS ReadTheDocs Site](http://fims.readthedocs.org/en/latest/)
+
   * [Getting Started] (https://github.com/biocodellc/biocode-fims-commons/wiki/Getting-Started)
 
 About Biocode-FIMS
